@@ -1,0 +1,69 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Smart Task Analyzer</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{% static 'styles.css' %}" />
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>🧠 Smart Task Analyzer</h1>
+      <p>Analyze, Organize, and Prioritize Your Work Smarter</p>
+    </header>
+
+    <main>
+      <!-- LEFT PANEL -->
+      <section class="left">
+        <h2>📌 Add Task</h2>
+
+        <input id="title" placeholder="Task Title" />
+        <input id="due_date" type="date" />
+        <input id="importance" type="number" min="1" max="10" placeholder="Importance (1-10)" />
+        <input id="estimated_hours" type="number" min="1" placeholder="Estimated Hours" />
+        <input id="dependencies" placeholder="Dependencies (IDs: 1,2)" />
+
+        <button id="addTaskBtn">➕ Add Task</button>
+
+        <hr style="margin:15px 0; opacity:0.3;">
+
+        <h3>📥 Bulk JSON Input</h3>
+        <textarea id="bulkInput" rows="6"
+          placeholder='[{"title":"Prepare report","due_date":"2025-12-01","importance":9,"estimated_hours":3}]'></textarea>
+
+        <div class="controls" style="margin-top: 12px;">
+          <select id="strategy">
+            <option value="smart">Smart Balance</option>
+            <option value="fastest">Fastest Wins</option>
+            <option value="impact">High Impact</option>
+            <option value="deadline">Deadline Driven</option>
+          </select>
+
+          <button id="analyzeBtn">📊 Analyze</button>
+          <button id="suggestBtn">⭐ Suggest Top 3</button>
+        </div>
+
+        <h3 style="margin-top:20px;">📝 Local Tasks</h3>
+        <ul id="taskList"></ul>
+      </section>
+
+      <!-- RIGHT PANEL -->
+      <section class="right">
+        <h2>📈 Results</h2>
+        <div id="results"></div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© 2025 Smart Task Analyzer</small>
+    </footer>
+
+  </div>
+
+  <script src="{% static 'script.js' %}"></script>
+</body>
+</html>

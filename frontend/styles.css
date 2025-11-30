@@ -1,0 +1,192 @@
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", "Poppins", Arial, sans-serif;
+  background: linear-gradient(120deg, #eef2ff, #f8fbff);
+  color: #222;
+  min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1250px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 38px;
+  font-weight: bold;
+  color: #2f80ed;
+  text-shadow: 0 2px 6px rgba(47,128,237,0.2);
+}
+
+header p {
+  color: #555;
+  margin-top: 6px;
+}
+
+/* MAIN LAYOUT */
+main {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* PANELS */
+.left, .right {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.25s ease;
+}
+
+.left:hover, .right:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.left {
+  flex: 1 1 380px;
+}
+
+.right {
+  flex: 1 1 600px;
+}
+
+/* INPUTS */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #cfd7e3;
+  background: #f7f9ff;
+  transition: 0.25s;
+  font-size: 15px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #2f80ed;
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(47,128,237,0.3);
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #2f80ed;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  background: #1e67d9;
+  box-shadow: 0 4px 12px rgba(47,128,237,0.4);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* LOCAL TASK LIST */
+#taskList li {
+  background: #eef4ff;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  border-left: 6px solid #2f80ed;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+#taskList li:hover {
+  background: #e0eaff;
+  transform: translateX(4px);
+}
+
+/* RESULT CARDS */
+#results .card {
+  padding: 16px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+  transition: 0.25s ease;
+}
+
+#results .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* PRIORITY COLORS */
+.priority-high {
+  border-left: 10px solid #ff5b5b;
+}
+
+.priority-medium {
+  border-left: 10px solid #ffba3b;
+}
+
+.priority-low {
+  border-left: 10px solid #3ddc84;
+}
+
+/* TAG BADGES */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.badge-important {
+  background: #ffefef;
+  color: #d63c3c;
+}
+
+.badge-hours {
+  background: #e7f4ff;
+  color: #1e6dd1;
+}
+
+.badge-deps {
+  background: #fff4d4;
+  color: #b17a00;
+}
+
+/* DETAILS */
+details {
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #666;
+}
